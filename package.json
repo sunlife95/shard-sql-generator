@@ -1,0 +1,28 @@
+{
+  "name": "shard-sql-generator",
+  "version": "1.0.0",
+  "description": "A tool to connect to databases and generate sharded SQL statements based on input SQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "database",
+    "sharding",
+    "sql",
+    "mysql",
+    "postgresql"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "mysql2": "^3.9.0",
+    "pg": "^8.11.0",
+    "commander": "^11.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  }
+}
